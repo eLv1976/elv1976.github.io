@@ -1,9 +1,12 @@
 # 两口笔记
-- [About](http://localhost:1313/about/)
+- [About](https://elv1976.github.io/about/)
 
 ## Posts
-- [分类 I 的第一篇文章](http://localhost:1313/posts/11/)
-- [分类 I 的第二篇文章](http://localhost:1313/posts/12/)
-- [分类 II 的第一篇文章](http://localhost:1313/posts/21/)
-- [分类 II 的第二篇文章](http://localhost:1313/posts/second/)
-- [第二节](http://localhost:1313/posts/first-post/)
+- [分类 I 的第一篇文章](https://elv1976.github.io/posts/11/)
+- [分类 I 的第二篇文章](https://elv1976.github.io/posts/12/)
+- [分类 II 的第一篇文章](https://elv1976.github.io/posts/21/)
+- [分类 II 的第二篇文章](https://elv1976.github.io/posts/22/)
+- [分类 II 的第二篇文章](https://elv1976.github.io/posts/second/)
+- [分类 III 的第一篇文章](https://elv1976.github.io/posts/31/)
+- [分类 III 的第二篇文章](https://elv1976.github.io/posts/32/)
+- [第二节](https://elv1976.github.io/posts/first-post/)

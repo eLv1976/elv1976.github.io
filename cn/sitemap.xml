@@ -2,52 +2,52 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>http://localhost:1313/cn/categories/</loc>
-    <xhtml:link
-                rel="alternate"
-                hreflang="cn"
-                href="http://localhost:1313/cn/categories/"
-                />
+    <loc>https://elv1976.github.io/cn/categories/</loc>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="http://localhost:1313/categories/"
+                href="https://elv1976.github.io/categories/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="cn"
+                href="https://elv1976.github.io/cn/categories/"
                 />
   </url><url>
-    <loc>http://localhost:1313/cn/series/</loc>
+    <loc>https://elv1976.github.io/cn/series/</loc>
     <xhtml:link
                 rel="alternate"
                 hreflang="cn"
-                href="http://localhost:1313/cn/series/"
+                href="https://elv1976.github.io/cn/series/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="http://localhost:1313/series/"
+                href="https://elv1976.github.io/series/"
                 />
   </url><url>
-    <loc>http://localhost:1313/cn/tags/</loc>
-    <xhtml:link
-                rel="alternate"
-                hreflang="cn"
-                href="http://localhost:1313/cn/tags/"
-                />
+    <loc>https://elv1976.github.io/cn/tags/</loc>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="http://localhost:1313/tags/"
+                href="https://elv1976.github.io/tags/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="cn"
+                href="https://elv1976.github.io/cn/tags/"
                 />
   </url><url>
-    <loc>http://localhost:1313/cn/</loc>
+    <loc>https://elv1976.github.io/cn/</loc>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="http://localhost:1313/"
+                href="https://elv1976.github.io/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="cn"
-                href="http://localhost:1313/cn/"
+                href="https://elv1976.github.io/cn/"
                 />
   </url>
 </urlset>
