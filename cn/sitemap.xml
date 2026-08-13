@@ -41,13 +41,13 @@
     <loc>https://elv1976.github.io/cn/</loc>
     <xhtml:link
                 rel="alternate"
-                hreflang="en"
-                href="https://elv1976.github.io/"
+                hreflang="cn"
+                href="https://elv1976.github.io/cn/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="cn"
-                href="https://elv1976.github.io/cn/"
+                hreflang="en"
+                href="https://elv1976.github.io/"
                 />
   </url>
 </urlset>

@@ -5,19 +5,6 @@
     <loc>https://elv1976.github.io/posts/</loc>
     <lastmod>2026-08-07T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://elv1976.github.io/</loc>
-    <lastmod>2026-08-07T00:00:00+00:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="en"
-                href="https://elv1976.github.io/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="cn"
-                href="https://elv1976.github.io/cn/"
-                />
-  </url><url>
     <loc>https://elv1976.github.io/posts/11/</loc>
     <lastmod>2026-08-07T00:00:00+00:00</lastmod>
   </url><url>
@@ -38,6 +25,19 @@
   </url><url>
     <loc>https://elv1976.github.io/posts/32/</loc>
     <lastmod>2026-08-07T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://elv1976.github.io/</loc>
+    <lastmod>2026-08-07T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="cn"
+                href="https://elv1976.github.io/cn/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://elv1976.github.io/"
+                />
   </url><url>
     <loc>https://elv1976.github.io/posts/first-post/</loc>
     <lastmod>2026-08-07T00:00:00+00:00</lastmod>
