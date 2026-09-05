@@ -2,91 +2,106 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://elv1976.github.io/posts/</loc>
-    <lastmod>2026-08-07T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://elv1976.github.io/posts/11/</loc>
-    <lastmod>2026-08-07T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://elv1976.github.io/posts/12/</loc>
-    <lastmod>2026-08-07T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://elv1976.github.io/posts/21/</loc>
-    <lastmod>2026-08-07T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://elv1976.github.io/posts/22/</loc>
-    <lastmod>2026-08-07T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://elv1976.github.io/posts/second/</loc>
-    <lastmod>2026-08-07T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://elv1976.github.io/posts/31/</loc>
-    <lastmod>2026-08-07T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://elv1976.github.io/posts/32/</loc>
-    <lastmod>2026-08-07T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://elv1976.github.io/</loc>
-    <lastmod>2026-08-07T00:00:00+00:00</lastmod>
+    <loc>https://elv1976.github.io/en/about/</loc>
+    <lastmod>2026-08-16T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
-                hreflang="cn"
-                href="https://elv1976.github.io/cn/"
+                hreflang="zh-cn"
+                href="https://elv1976.github.io/about/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
+                href="https://elv1976.github.io/en/about/"
+                />
+  </url><url>
+    <loc>https://elv1976.github.io/en/</loc>
+    <lastmod>2026-08-16T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-cn"
                 href="https://elv1976.github.io/"
                 />
-  </url><url>
-    <loc>https://elv1976.github.io/posts/first-post/</loc>
-    <lastmod>2026-08-07T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://elv1976.github.io/about/</loc>
-    <lastmod>2026-05-09T12:00:00+05:30</lastmod>
-  </url><url>
-    <loc>https://elv1976.github.io/archives.fr/</loc>
-  </url><url>
-    <loc>https://elv1976.github.io/archives/</loc>
-  </url><url>
-    <loc>https://elv1976.github.io/categories/</loc>
     <xhtml:link
                 rel="alternate"
-                hreflang="cn"
-                href="https://elv1976.github.io/cn/categories/"
+                hreflang="en"
+                href="https://elv1976.github.io/en/"
+                />
+  </url><url>
+    <loc>https://elv1976.github.io/en/posts/2026-08-16_test/</loc>
+    <lastmod>2026-08-16T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://elv1976.github.io/en/posts/</loc>
+    <lastmod>2026-08-16T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-cn"
+                href="https://elv1976.github.io/posts/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
+                href="https://elv1976.github.io/en/posts/"
+                />
+  </url><url>
+    <loc>https://elv1976.github.io/en/archives/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-cn"
+                href="https://elv1976.github.io/archives/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://elv1976.github.io/en/archives/"
+                />
+  </url><url>
+    <loc>https://elv1976.github.io/en/categories/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-cn"
                 href="https://elv1976.github.io/categories/"
                 />
-  </url><url>
-    <loc>https://elv1976.github.io/search/</loc>
-  </url><url>
-    <loc>https://elv1976.github.io/search.fr/</loc>
-  </url><url>
-    <loc>https://elv1976.github.io/series/</loc>
     <xhtml:link
                 rel="alternate"
-                hreflang="cn"
-                href="https://elv1976.github.io/cn/series/"
+                hreflang="en"
+                href="https://elv1976.github.io/en/categories/"
+                />
+  </url><url>
+    <loc>https://elv1976.github.io/en/search/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-cn"
+                href="https://elv1976.github.io/search/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
+                href="https://elv1976.github.io/en/search/"
+                />
+  </url><url>
+    <loc>https://elv1976.github.io/en/series/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-cn"
                 href="https://elv1976.github.io/series/"
                 />
-  </url><url>
-    <loc>https://elv1976.github.io/tags/</loc>
     <xhtml:link
                 rel="alternate"
-                hreflang="cn"
-                href="https://elv1976.github.io/cn/tags/"
+                hreflang="en"
+                href="https://elv1976.github.io/en/series/"
+                />
+  </url><url>
+    <loc>https://elv1976.github.io/en/tags/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-cn"
+                href="https://elv1976.github.io/tags/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="https://elv1976.github.io/tags/"
+                href="https://elv1976.github.io/en/tags/"
                 />
   </url>
 </urlset>

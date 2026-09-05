@@ -1,0 +1,6 @@
+# 庄鲲鹏
+- [About](http://localhost:1313/zh/about/)
+
+## Posts
+- [分类 I 的第二篇文章](http://localhost:1313/zh/posts/12/)
+- [分类 I 的第一篇文章](http://localhost:1313/zh/posts/11/)

@@ -2,14 +2,16 @@
 <sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 	
 		<sitemap>
-			<loc>https://elv1976.github.io/cn/sitemap.xml</loc>
+			<loc>https://elv1976.github.io/zh/sitemap.xml</loc>
+			
+				<lastmod>2026-09-04T00:00:00+00:00</lastmod>
 			
 		</sitemap>
 	
 		<sitemap>
 			<loc>https://elv1976.github.io/en/sitemap.xml</loc>
 			
-				<lastmod>2026-08-07T00:00:00+00:00</lastmod>
+				<lastmod>2026-08-16T00:00:00+00:00</lastmod>
 			
 		</sitemap>
 	
