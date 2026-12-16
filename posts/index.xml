@@ -6,8 +6,38 @@
     <description>Recent content in Posts on 阿吕（ē&#39;lǚ）的博客</description>
     <generator>Hugo</generator>
     <language>zh-cn</language>
-    <lastBuildDate>Fri, 04 Sep 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://elv1976.github.io/posts/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>角度、辩证、成长</title>
+      <link>https://elv1976.github.io/posts/2026-12-12_%E8%A7%92%E5%BA%A6/</link>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://elv1976.github.io/posts/2026-12-12_%E8%A7%92%E5%BA%A6/</guid>
+      <description>&lt;p&gt;以不同&lt;strong&gt;角度&lt;/strong&gt;看事情会有截然不同的心理暗示，这也是&lt;strong&gt;辩证思维（dialectical thinking）&lt;/strong&gt;，亦是&lt;strong&gt;成长型思维（growth mindset）&lt;/strong&gt;。下面列几个网上泊来的例子：&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;我的人生没有失败，要么成功，要么成长。&lt;/li&gt;
+&lt;li&gt;我的人生没有敌人，要么朋友，要么老师。&lt;/li&gt;
+&lt;li&gt;我的人生没有白走的路，走对了就庆祝，走错了就领悟。&lt;/li&gt;
+&lt;li&gt;我的人生没有白受的苦，熬过去就是底气，想通了就是格局。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&#34;版本信息&#34;&gt;版本信息&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;2026年12月12日：v0.1&lt;/li&gt;
+&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>抛物线与单调范围</title>
+      <link>https://elv1976.github.io/posts/2026-09-08_%E6%8A%9B%E7%89%A9%E7%BA%BF%E4%B8%8E%E5%8D%95%E8%B0%83%E8%8C%83%E5%9B%B4/</link>
+      <pubDate>Tue, 08 Sep 2026 00:00:00 +0000</pubDate>
+      <guid>https://elv1976.github.io/posts/2026-09-08_%E6%8A%9B%E7%89%A9%E7%BA%BF%E4%B8%8E%E5%8D%95%E8%B0%83%E8%8C%83%E5%9B%B4/</guid>
+      <description>&lt;p&gt;先来看两个题目：&lt;/p&gt;
+&lt;h2 id=&#34;题目一&#34;&gt;题目一&lt;/h2&gt;
+&lt;p&gt;在平面直角坐标系 \( xOy \) 中，抛物线 \( y=ax^2+bx \) \(( a&amp;gt;0) \) 过点 \( A(-3a,m) \) 和点 \( B(a,m) \)。求解：&lt;/p&gt;
+&lt;p&gt;（1） 用含 \( a \) 的式子表示 \(b\)；&lt;/p&gt;
+&lt;p&gt;（2）点 \( C(t-1,n) \) 在抛物线上，且 \( m&amp;gt;n \)。过点 \( D(t,0) \) 作 \( x \) 轴的垂线，交抛物线于点 \( P \)，交直线 \( y=-ax \) 于点 \( Q \)，\( PQ \) 的长随着 \( t \) 的增大而增大，求 \( a \) 的取值范围。&lt;/p&gt;
+&lt;p&gt;解：（1）方法一：&lt;/p&gt;
+&lt;p&gt;抛物线 \( y \) 过点 \( A \) 和点 \( B \)，则有&lt;/p&gt;</description>
+    </item>
     <item>
       <title>五岳的来历</title>
       <link>https://elv1976.github.io/posts/2026-08-16_%E4%BA%94%E5%B2%B3%E7%9A%84%E6%9D%A5%E5%8E%86/</link>
